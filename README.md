@@ -5,7 +5,7 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> プロフィール
 
 - 🧑‍💻 北海道大学　情報科学院 修士2年
-- イラストに関する研究
+- デジタルペイントツール
 - 📫 SNS: [Twitter - @spiralneet](https://x.com/spiralneet)
 <br>
 
