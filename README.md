@@ -17,7 +17,7 @@
 <img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=blender,c,cs,css,docker,express,firebase,gcp,html,java,js,nodejs,postgres,prisma,r,ruby,sass,tailwind,unity" />
 <br>
 
-## 😀基礎的な理解
+## 😀基礎
 <img alt="my skills" src="https://skillicons.dev/icons?theme=dark&perline=7&i=astro,cpp,cmake,nextjs,py,react,ts" />
 <br>
 
